@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wayne Harris - Developer</title>
+
+    <!-- NES.css -->
+    <link href="https://unpkg.com/nes.css@latest/css/nes.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Press+Start+2P" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Press Start 2P', cursive;
+            background-color: #212529;
+            color: #fff;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+        }
+
+        .nes-container {
+            margin-bottom: 2rem;
+            background-color: #fff;
+            color: #212529;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        p, li {
+            font-size: 0.8rem;
+            line-height: 2;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            image-rendering: pixelated;
+            margin-bottom: 1rem;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .project {
+            margin-bottom: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            p, li {
+                font-size: 0.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Wayne Harris</h1>
+            <p>Software Developer</p>
+        </div>
+
+        <!-- About Section -->
+        <section class="nes-container with-title">
+            <h2 class="title">About Me</h2>
+            <p>
+                Hello! I'm Wayne Harris, a passionate software developer with experience in building web applications
+                and solving complex problems. I love creating elegant solutions and continuously learning new technologies.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="nes-container with-title">
+            <h2 class="title">Skills</h2>
+            <ul class="skills-list">
+                <li><span class="nes-badge"><span class="is-primary">JavaScript</span></span></li>
+                <li><span class="nes-badge"><span class="is-success">Python</span></span></li>
+                <li><span class="nes-badge"><span class="is-warning">React</span></span></li>
+                <li><span class="nes-badge"><span class="is-error">Node.js</span></span></li>
+                <li><span class="nes-badge"><span class="is-primary">HTML/CSS</span></span></li>
+                <li><span class="nes-badge"><span class="is-success">Git</span></span></li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="nes-container with-title">
+            <h2 class="title">Projects</h2>
+
+            <div class="project">
+                <h3>Project 1</h3>
+                <p>Description of your first project. What technologies did you use? What problem did it solve?</p>
+                <a href="#" class="nes-btn is-primary">View Project</a>
+            </div>
+
+            <div class="project">
+                <h3>Project 2</h3>
+                <p>Description of your second project. Highlight the key features and your contributions.</p>
+                <a href="#" class="nes-btn is-success">View Project</a>
+            </div>
+
+            <div class="project">
+                <h3>Project 3</h3>
+                <p>Description of your third project. What makes this project interesting or challenging?</p>
+                <a href="#" class="nes-btn is-warning">View Project</a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="nes-container with-title">
+            <h2 class="title">Contact</h2>
+            <p>Feel free to reach out to me through any of these platforms:</p>
+            <div class="contact-links">
+                <a href="https://github.com/wayneharris" class="nes-btn">
+                    <i class="nes-icon github"></i> GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/wayneharris" class="nes-btn is-primary">
+                    <i class="nes-icon linkedin"></i> LinkedIn
+                </a>
+                <a href="mailto:wayne@wayneharris.co.uk" class="nes-btn is-success">
+                    Email
+                </a>
+                <a href="https://wayneharris.co.uk" class="nes-btn is-warning">
+                    Website
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer style="text-align: center; margin-top: 3rem; font-size: 0.7rem;">
+            <p>&copy; 2025 Wayne Harris. Built with NES.css</p>
+        </footer>
+    </div>
+</body>
+</html>
